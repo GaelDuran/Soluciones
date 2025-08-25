@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "T1WREiM60B4=",
+  "dgSpecHash": "C2J6FkmX5aM=",
   "success": true,
   "projectFilePath": "C:\\Users\\gaele\\Documents\\Soluciones\\BooksProject.Console\\BooksProject.Console.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\gaele\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.19\\microsoft.netcore.app.ref.8.0.19.nupkg.sha512",
+    "C:\\Users\\gaele\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.19\\microsoft.windowsdesktop.app.ref.8.0.19.nupkg.sha512",
+    "C:\\Users\\gaele\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.19\\microsoft.aspnetcore.app.ref.8.0.19.nupkg.sha512"
+  ],
   "logs": []
 }
