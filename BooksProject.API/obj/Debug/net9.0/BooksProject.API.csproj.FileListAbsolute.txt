@@ -1,0 +1,70 @@
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\appsettings.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.staticwebassets.endpoints.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.exe
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.deps.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.runtimeconfig.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.pdb
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.csproj.AssemblyReference.cache
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.AssemblyInfoInputs.cache
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.AssemblyInfo.cs
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.csproj.CoreCompileInputs.cache
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\scopedcss\bundle\BooksProject.API.styles.css
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksPro.D63F029C.Up2Date
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\refint\BooksProject.API.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.pdb
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.genruntimeconfig.cache
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\obj\Debug\net9.0\ref\BooksProject.API.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pablo\Documents\Sistemas Georeferenciados\Soluciones\BooksProject.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\appsettings.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.staticwebassets.endpoints.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.exe
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.deps.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.runtimeconfig.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\BooksProject.API.pdb
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.csproj.AssemblyReference.cache
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.AssemblyInfoInputs.cache
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.AssemblyInfo.cs
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.csproj.CoreCompileInputs.cache
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\scopedcss\bundle\BooksProject.API.styles.css
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksPro.D63F029C.Up2Date
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\refint\BooksProject.API.dll
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.pdb
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\BooksProject.API.genruntimeconfig.cache
+C:\Users\gaele\OneDrive\Universidad\Soluciones\Soluciones\BooksProject.API\obj\Debug\net9.0\ref\BooksProject.API.dll
